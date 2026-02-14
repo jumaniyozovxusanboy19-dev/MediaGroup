@@ -1,0 +1,32 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyInterpreterInspection" enabled="false" level="WARNING" enabled_by_default="false" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="aiogram" />
+          <option value="aiohttp" />
+          <option value="aiosignal" />
+          <option value="async-timeout" />
+          <option value="attrs" />
+          <option value="Babel" />
+          <option value="certifi" />
+          <option value="charset-normalizer" />
+          <option value="environs" />
+          <option value="frozenlist" />
+          <option value="idna" />
+          <option value="magic-filter" />
+          <option value="marshmallow" />
+          <option value="multidict" />
+          <option value="packaging" />
+          <option value="propcache" />
+          <option value="python-dotenv" />
+          <option value="pytz" />
+          <option value="typing_extensions" />
+          <option value="yarl" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
